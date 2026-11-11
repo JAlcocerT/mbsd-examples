@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.9.9 - Release Candidate, Paired
+
+Paired with core v0.9.9, which continues the 1.0 release candidate with no
+API or schema change; still requires `mbsd>=0.9.8,<0.10`, and CI now checks
+out core `v0.9.9`.
+
+- **Tagged on a passing tree.** `v0.9.8` was tagged before two test-only
+  fixes to the golden interop fixture test (quaternions compared up to sign,
+  and at float32-relevant precision), so that commit failed CI. `v0.9.9`
+  includes both. No example, fixture or consumed schema changes.
+
 ## v0.9.8 - Release Candidate
 
 Paired with core v0.9.8 (the 1.0 release candidate); requires

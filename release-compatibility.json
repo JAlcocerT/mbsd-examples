@@ -1,8 +1,8 @@
 {
-  "release": "0.9.8",
+  "release": "0.9.9",
   "status": "release_candidate",
-  "core_ref": "v0.9.8",
-  "examples_ref": "v0.9.8",
+  "core_ref": "v0.9.9",
+  "examples_ref": "v0.9.9",
   "core_range": ">=0.9.8,<0.10",
   "reference_consumer": {
     "engine": "blender",
