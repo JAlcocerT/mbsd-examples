@@ -2,14 +2,19 @@
 
 ## v0.9.9 - Release Candidate, Paired
 
-Paired with core v0.9.9, which continues the 1.0 release candidate with no
-API or schema change; still requires `mbsd>=0.9.8,<0.10`, and CI now checks
-out core `v0.9.9`.
+Paired with core v0.9.9, which reopens the 1.0 candidate to add torque pairs,
+a spatial prismatic joint, non-overshooting tables, a cheaper constraint bias
+and experimental stateful force elements. Still requires `mbsd>=0.9.8,<0.10`;
+CI now checks out core `v0.9.9`.
 
+- Every example, the gallery tests and the golden interop fixtures pass
+  unchanged against core v0.9.9. Spatial results are now written as
+  constrained-result v4 (core's new default bias moves them within
+  integrator tolerance); `release-compatibility.json` consumes v3 and v4.
 - **Tagged on a passing tree.** `v0.9.8` was tagged before two test-only
   fixes to the golden interop fixture test (quaternions compared up to sign,
   and at float32-relevant precision), so that commit failed CI. `v0.9.9`
-  includes both. No example, fixture or consumed schema changes.
+  includes both.
 
 ## v0.9.8 - Release Candidate
 
